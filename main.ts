@@ -1,3 +1,4 @@
+// Revision after first check run: line lands in one read, kept as written.
 // Entry: funniest one line for why an agent needs one more dependency.
 // The fresh angle is not install bloat itself but borrowed confidence:
 // nine lines of code wrapped in an enterprise-grade README.
